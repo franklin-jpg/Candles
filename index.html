@@ -1,0 +1,571 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Candles Restaurant & Lounge — Awka</title>
+ <link
+        href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;0,700;1,300;1,400&family=Jost:wght@300;400;500;600&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- CURSOR -->
+<div id="cursor"></div>
+<div id="cursor-follower"></div>
+
+<!-- LOADER -->
+<div id="loader">
+  <div class="loader-logo ">Candles</div>
+  <div class="loader-tagline">Restaurant &amp; Lounge · Awka</div>
+  <div class="loader-bar-wrap"><div class="loader-bar"></div></div>
+</div>
+
+<!-- NAVIGATION -->
+<nav id="navbar">
+  <a href="#hero" class="nav-logo">Candles<span>Restaurant &amp; Lounge</span></a>
+  <ul class="nav-links">
+    <li><a href="#about">Story</a></li>
+    <li><a href="#menu">Order</a></li>
+    <li><a href="#dining">Dining</a></li>
+    <li><a href="#atmosphere">Atmosphere</a></li>
+    <li><a href="#location">Location</a></li>
+    <li><a href="#reservation" class="nav-cta">Reserve</a></li>
+  </ul>
+  <button class="hamburger" id="hamburger" aria-label="Menu">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+
+<!-- MOBILE MENU -->
+<div class="mobile-menu" id="mobileMenu">
+  <a href="#about" class="mobile-link">Story</a>
+  <a href="#menu" class="mobile-link">Order</a>
+  <a href="#dining" class="mobile-link">Dining</a>
+  <a href="#atmosphere" class="mobile-link">Atmosphere</a>
+  <a href="#location" class="mobile-link">Location</a>
+  <a href="#reservation" class="mobile-link">Reserve</a>
+</div>
+
+<!-- HERO -->
+<section id="hero">
+  <div class="hero-bg">
+    <div class="hero-bg-img" id="heroBg"></div>
+  </div>
+  <div class="hero-overlay"></div>
+  <canvas class="hero-particles" id="particleCanvas"></canvas>
+  <div class="hero-content">
+    <div class="hero-badge">Est. Awka, Anambra</div>
+    <h1 class="hero-logo">Candles</h1>
+    <p class="hero-sub-brand">Restaurant &amp; Lounge</p>
+    <p class="hero-headline">A Luxurious Dining &amp; Lounge Experience<br>in the Heart of Awka</p>
+    <p class="hero-desc">Where fine dining meets elegant nightlife. Romantic ambiance, exceptional cocktails, exquisite cuisine — crafted for the discerning.</p>
+    <div class="hero-btns">
+      <a href="#reservation" class="btn-primary"><span>Reserve a Table</span></a>
+      <a href="#menu" class="btn-outline">Explore Menu</a>
+    </div>
+  </div>
+  <div class="hero-scroll">
+    <span>Discover</span>
+    <div class="scroll-line"></div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about">
+  <div class="container section-pad">
+    <div class="about-grid">
+      <div class="about-img-wrap reveal">
+        <img src="" id="restaurantImg" alt="Candles Restaurant Interior" class="about-img">
+        <div class="about-img-frame"></div>
+      </div>
+      <div class="reveal reveal-delay-2">
+        <div class="about-gold-accent"></div>
+        <span class="about-label">Our Story</span>
+        <h2 class="about-title">Where Every Meal Becomes a <em>Cherished Memory</em></h2>
+        <p class="about-text">Candles Restaurant and Lounge is Awka's premier luxury dining and social destination — a sanctuary where the warmth of candlelight meets the vibrancy of upscale lounge culture.</p>
+        <p class="about-text">We bring together fine dining, exceptional cocktails, curated wines, refreshing beers, and indulgent desserts under one roof. Whether you're celebrating, unwinding, or entertaining, Candles offers an experience that transcends ordinary dining.</p>
+        <p class="about-text">With a romantic atmosphere, live sports viewing, and family-friendly comfort, every visit is uniquely yours — cosy, trendy, and unmistakably upmarket.</p>
+        <div class="about-stats">
+          <div class="stat-item">
+            <span class="stat-num">★★★★★</span>
+            <span class="stat-label">Guest Rating</span>
+          </div>
+          <div class="stat-item">
+            <span class="stat-num">100+</span>
+            <span class="stat-label">Menu Items</span>
+          </div>
+          <div class="stat-item">
+            <span class="stat-num">7</span>
+            <span class="stat-label">Days a Week</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FEATURES -->
+<section id="features">
+  <div class="container section-pad">
+    <span class="section-label reveal">Why Choose Candles</span>
+    <div class="gold-line reveal"></div>
+    <h2 class="section-title reveal">The <em>Candles</em> Experience</h2>
+    <p class="section-desc reveal">Every detail crafted to delight — from the first sip to the last bite, we deliver a world-class experience.</p>
+    <div class="features-grid">
+      <div class="feature-card reveal reveal-delay-1">
+        <span class="feature-icon">🍸</span>
+        <h3 class="feature-title">Exceptional Cocktails</h3>
+        <p class="feature-desc">Our master mixologists craft signature cocktails that balance artistry with bold, complex flavours for a truly extraordinary sipping experience.</p>
+        <div class="feature-card-glow"></div>
+      </div>
+      <div class="feature-card reveal reveal-delay-2">
+        <span class="feature-icon">🍷</span>
+        <h3 class="feature-title">Curated Wine List</h3>
+        <p class="feature-desc">An expertly curated selection of old-world and new-world wines, chosen to complement every dish and occasion on our menu.</p>
+        <div class="feature-card-glow"></div>
+      </div>
+      <div class="feature-card reveal reveal-delay-3">
+        <span class="feature-icon">🍺</span>
+        <h3 class="feature-title">Premium Beer Selection</h3>
+        <p class="feature-desc">From crisp lagers to bold craft ales, our extensive beer menu offers the perfect companion for relaxed, social dining moments.</p>
+        <div class="feature-card-glow"></div>
+      </div>
+      <div class="feature-card reveal reveal-delay-4">
+        <span class="feature-icon">🍮</span>
+        <h3 class="feature-title">Artisan Desserts</h3>
+        <p class="feature-desc">Indulgent desserts crafted with passion — from silky chocolate fondants to exotic fruit creations that end every meal on a divine note.</p>
+        <div class="feature-card-glow"></div>
+      </div>
+      <div class="feature-card reveal reveal-delay-1">
+        <span class="feature-icon">🕯️</span>
+        <h3 class="feature-title">Romantic Atmosphere</h3>
+        <p class="feature-desc">Intimate candlelit tables, warm ambient lighting, and a curated soundscape create the perfect backdrop for romance and celebration.</p>
+        <div class="feature-card-glow"></div>
+      </div>
+      <div class="feature-card reveal reveal-delay-2">
+        <span class="feature-icon">📺</span>
+        <h3 class="feature-title">Live Sports Viewing</h3>
+        <p class="feature-desc">Catch all the big games on our premium screens while enjoying great food and drinks in the comfort of our luxurious lounge setting.</p>
+        <div class="feature-card-glow"></div>
+      </div>
+      <div class="feature-card reveal reveal-delay-3">
+        <span class="feature-icon">👨‍👩‍👧</span>
+        <h3 class="feature-title">Family Friendly</h3>
+        <p class="feature-desc">High chairs available, a welcoming family environment, and a menu that caters to all ages — dining out is better together at Candles.</p>
+        <div class="feature-card-glow"></div>
+      </div>
+      <div class="feature-card reveal reveal-delay-4">
+        <span class="feature-icon">✨</span>
+        <h3 class="feature-title">Trendy &amp; Upmarket</h3>
+        <p class="feature-desc">A cutting-edge lounge aesthetic meets refined dining culture. Candles is where Awka's most discerning guests come to see and be seen.</p>
+        <div class="feature-card-glow"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- MENU / ORDER -->
+<section id="menu">
+  <div class="container section-pad">
+    <div class="menu-header reveal">
+      <span class="section-label">Signature Menu</span>
+      <div class="gold-line"></div>
+      <h2 class="section-title">Culinary <em>Masterpieces</em></h2>
+      <p class="section-desc">From our kitchen to your table — bold flavours, artful presentation.<br>Order for delivery, takeaway, or dine-in.</p>
+    </div>
+    <div class="menu-tabs reveal" id="menuTabs">
+      <button class="menu-tab active" data-cat="all">All</button>
+      <button class="menu-tab" data-cat="food">Food</button>
+      <button class="menu-tab" data-cat="cocktails">Cocktails</button>
+      <button class="menu-tab" data-cat="desserts">Desserts</button>
+      <button class="menu-tab" data-cat="wines">Wines</button>
+    </div>
+    <div class="menu-grid" id=""></div>
+    <div class="menu-cta reveal">
+      <a href="#reservation" class="btn-primary"><span>Make a Reservation</span></a>
+    </div>
+  </div>
+</section>
+
+<!-- DINING OPTIONS -->
+<section id="dining">
+  <div class="container section-pad">
+    <span class="section-label reveal">How We Serve</span>
+    <div class="gold-line reveal"></div>
+    <h2 class="section-title reveal">Dining &amp; <em>Service Options</em></h2>
+    <p class="section-desc reveal">From intimate dinners to corporate catering — we tailor every experience to your needs.</p>
+    <div class="dining-grid reveal">
+      <div class="dining-card">
+        <span class="dining-icon">☀️</span>
+        <h3 class="dining-title">Brunch</h3>
+        <p class="dining-desc">Leisurely weekend mornings done right — coffee, cocktails, and a menu designed for slow, savoured mornings.</p>
+      </div>
+      <div class="dining-card">
+        <span class="dining-icon">🌤️</span>
+        <h3 class="dining-title">Lunch</h3>
+        <p class="dining-desc">Midday dining that energises. Light bites to full meals — perfect for meetings, dates, or solo indulgence.</p>
+      </div>
+      <div class="dining-card">
+        <span class="dining-icon">🌙</span>
+        <h3 class="dining-title">Dinner</h3>
+        <p class="dining-desc">Our flagship experience. An evening of culinary artistry, flowing drinks, and an atmosphere unlike anywhere else in Awka.</p>
+      </div>
+      <div class="dining-card">
+        <span class="dining-icon">🍰</span>
+        <h3 class="dining-title">Dessert</h3>
+        <p class="dining-desc">Dedicated dessert dining for sweet evenings. Sweet plates, dessert cocktails, and after-dinner indulgences.</p>
+      </div>
+      <div class="dining-card">
+        <span class="dining-icon">🎪</span>
+        <h3 class="dining-title">Catering</h3>
+        <p class="dining-desc">Bring the Candles experience to your event. Corporate, private, or social — our catering team does it flawlessly.</p>
+      </div>
+    </div>
+    <div class="service-section reveal">
+      <div class="service-pill">🚗 &nbsp; Delivery</div>
+      <div class="service-pill">📦 &nbsp; Takeaway</div>
+      <div class="service-pill">🍽️ &nbsp; Dine-in</div>
+      <div class="service-pill">📞 &nbsp; Reservations</div>
+      <div class="service-pill">👩‍🍳 &nbsp; Table Service</div>
+    </div>
+  </div>
+</section>
+
+<!-- OFFERINGS -->
+<section id="offerings">
+  <div class="container section-pad">
+    <span class="section-label reveal">Signature Offerings</span>
+    <div class="gold-line reveal"></div>
+    <h2 class="section-title reveal">What We <em>Pour &amp; Serve</em></h2>
+    <p class="section-desc reveal">A world of flavour awaits — from sunset cocktails to late-night indulgences, every craving finds its answer here.</p>
+    <div class="offerings-wrap reveal">
+      <div class="offering-tag"><span>🥃 Spirits</span></div>
+      <div class="offering-tag"><span>🍹 Cocktails</span></div>
+      <div class="offering-tag"><span>🍷 Wine</span></div>
+      <div class="offering-tag"><span>🍺 Beer</span></div>
+      <div class="offering-tag"><span>🥂 All-You-Can</span></div>
+      <div class="offering-tag"><span>🌙 Late-Night Food</span></div>
+      <div class="offering-tag"><span>🍢 Small Plates</span></div>
+      <div class="offering-tag"><span>⚡ Quick Bites</span></div>
+      <div class="offering-tag"><span>🫧 Non-Alcoholic</span></div>
+      <div class="offering-tag"><span>🍝 Pasta &amp; Mains</span></div>
+      <div class="offering-tag"><span>🥗 Fresh Salads</span></div>
+      <div class="offering-tag"><span>🍮 Desserts</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ATMOSPHERE -->
+<section id="atmosphere">
+  <div class="container section-pad">
+    <span class="section-label reveal">The Vibe</span>
+    <div class="gold-line reveal"></div>
+    <h2 class="section-title reveal">An Atmosphere Like <em>Nowhere Else</em></h2>
+    <p class="section-desc reveal">Six words define us. One visit proves them all.</p>
+    <div class="vibe-grid reveal">
+      <div class="vibe-card">
+        <span class="vibe-emoji">🛋️</span>
+        <span class="vibe-word">Casual</span>
+        <p class="vibe-desc">Come as you are. Our relaxed luxury welcomes every version of you.</p>
+      </div>
+      <div class="vibe-card">
+        <span class="vibe-emoji">🕯️</span>
+        <span class="vibe-word">Cosy</span>
+        <p class="vibe-desc">Warm corners, candlelight, and an embrace that makes time stand still.</p>
+      </div>
+      <div class="vibe-card">
+        <span class="vibe-emoji">🤫</span>
+        <span class="vibe-word">Quiet</span>
+        <p class="vibe-desc">A retreat from the noise — intimate spaces designed for meaningful conversation.</p>
+      </div>
+      <div class="vibe-card">
+        <span class="vibe-emoji">💝</span>
+        <span class="vibe-word">Romantic</span>
+        <p class="vibe-desc">The perfect setting for love — anniversary dinners, proposals, first dates.</p>
+      </div>
+      <div class="vibe-card">
+        <span class="vibe-emoji">🔥</span>
+        <span class="vibe-word">Trendy</span>
+        <p class="vibe-desc">Awka's coolest address. Fashion-forward, current, and always ahead of the curve.</p>
+      </div>
+      <div class="vibe-card">
+        <span class="vibe-emoji">👑</span>
+        <span class="vibe-word">Upmarket</span>
+        <p class="vibe-desc">Premium finishes, impeccable service, and a guest experience that sets the standard.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ACCESS / AMENITIES -->
+<section id="access">
+  <div class="container section-pad">
+    <span class="section-label reveal">Comfort &amp; Access</span>
+    <div class="gold-line reveal"></div>
+    <h2 class="section-title reveal">Thoughtfully <em>Designed for Everyone</em></h2>
+    <p class="section-desc reveal">We believe great dining should be accessible to all. Our facilities are crafted with inclusivity and convenience in mind.</p>
+    <div class="access-grid">
+      <div class="access-item reveal reveal-delay-1">
+        <div class="access-icon">♿</div>
+        <div>
+          <div class="access-text-title">Accessible Car Park</div>
+          <div class="access-text-desc">Dedicated wheelchair-accessible parking bays close to our entrance.</div>
+        </div>
+      </div>
+      <div class="access-item reveal reveal-delay-2">
+        <div class="access-icon">🚪</div>
+        <div>
+          <div class="access-text-title">Accessible Entrance</div>
+          <div class="access-text-desc">Level access entrance with ramp support for mobility devices.</div>
+        </div>
+      </div>
+      <div class="access-item reveal reveal-delay-3">
+        <div class="access-icon">🚻</div>
+        <div>
+          <div class="access-text-title">Accessible Restrooms</div>
+          <div class="access-text-desc">Fully equipped wheelchair-accessible toilet facilities on-site.</div>
+        </div>
+      </div>
+      <div class="access-item reveal reveal-delay-4">
+        <div class="access-icon">👶</div>
+        <div>
+          <div class="access-text-title">Great for Kids</div>
+          <div class="access-text-desc">A welcoming family environment with kid-friendly seating and menu options.</div>
+        </div>
+      </div>
+      <div class="access-item reveal reveal-delay-1">
+        <div class="access-icon">🪑</div>
+        <div>
+          <div class="access-text-title">High Chairs Available</div>
+          <div class="access-text-desc">Comfortable high chairs provided for our youngest guests on request.</div>
+        </div>
+      </div>
+      <div class="access-item reveal reveal-delay-2">
+        <div class="access-icon">🅿️</div>
+        <div>
+          <div class="access-text-title">Free Parking</div>
+          <div class="access-text-desc">Complimentary on-site parking lot with plenty of space for all our guests.</div>
+        </div>
+      </div>
+      <div class="access-item reveal reveal-delay-3">
+        <div class="access-icon">🛣️</div>
+        <div>
+          <div class="access-text-title">Street Parking</div>
+          <div class="access-text-desc">Convenient free street parking available directly in front of the venue.</div>
+        </div>
+      </div>
+      <div class="access-item reveal reveal-delay-4">
+        <div class="access-icon">🚘</div>
+        <div>
+          <div class="access-text-title">Plenty of Parking</div>
+          <div class="access-text-desc">No need to worry — we've ensured ample parking for groups and events.</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- LOCATION -->
+<section id="location">
+  <div class="container section-pad">
+    <span class="section-label reveal">Find Us</span>
+    <div class="gold-line reveal"></div>
+    <h2 class="section-title reveal">Visit <em>Candles</em> in Awka</h2>
+    <div class="location-grid">
+      <div class="map-placeholder reveal">
+        <div class="map-pin">📍</div>
+        <span>Candles Restaurant &amp; Lounge</span>
+        <span style="font-size:0.62rem;color:var(--text-muted)">Rt. Hon. Uche Okafor St, Awka</span>
+      </div>
+      <div class="reveal reveal-delay-2">
+        <h3 class="location-info-title">Right in the <em>Heart of Awka</em></h3>
+        <div class="location-address">
+          Rt. Hon. Uche Okafor Street<br>
+          Awka 420112<br>
+          Anambra State, Nigeria
+        </div>
+        <div class="location-btns">
+          <a href="https://maps.google.com" target="_blank" class="btn-primary"><span>📍 Get Directions</span></a>
+          <a href="tel:+2340000000000" class="btn-outline">📞 Call Now</a>
+          <a href="#reservation" class="btn-outline">📅 Book a Table</a>
+        </div>
+        <div class="location-suitability">
+          <div class="suit-label">Ideal for</div>
+          <div class="suit-tags">
+            <div class="suit-tag">Tourists</div>
+            <div class="suit-tag">Groups</div>
+            <div class="suit-tag">Families</div>
+            <div class="suit-tag">Students</div>
+            <div class="suit-tag">Business</div>
+            <div class="suit-tag">Date Night</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- RESERVATION CTA -->
+<section id="reservation">
+  <div class="reservation-wrap">
+    <h2 class="res-title reveal">Reserve Your <em>Luxury</em><br>Dining Experience</h2>
+    <p class="res-subtitle reveal">Secure your table — we'll have everything ready for you.</p>
+    <form class="res-form reveal" id="resForm">
+      <div class="form-row">
+        <div class="form-group">
+          <label class="form-label" for="res-name">Full Name</label>
+          <input type="text" id="res-name" class="form-input" placeholder="Your name" required>
+        </div>
+        <div class="form-group">
+          <label class="form-label" for="res-phone">Phone Number</label>
+          <input type="tel" id="res-phone" class="form-input" placeholder="+234 000 000 0000" required>
+        </div>
+      </div>
+      <div class="form-row">
+        <div class="form-group">
+          <label class="form-label" for="res-date">Date</label>
+          <input type="date" id="res-date" class="form-input" required>
+        </div>
+        <div class="form-group">
+          <label class="form-label" for="res-time">Time</label>
+          <select id="res-time" class="form-input form-select">
+            <option value="">Select time</option>
+            <option>10:00 AM</option><option>11:00 AM</option>
+            <option>12:00 PM</option><option>1:00 PM</option>
+            <option>2:00 PM</option><option>3:00 PM</option>
+            <option>4:00 PM</option><option>5:00 PM</option>
+            <option>6:00 PM</option><option>7:00 PM</option>
+            <option>8:00 PM</option><option>9:00 PM</option>
+            <option>10:00 PM</option>
+          </select>
+        </div>
+      </div>
+      <div class="form-group">
+        <label class="form-label" for="res-guests">Number of Guests</label>
+        <select id="res-guests" class="form-input form-select">
+          <option>1 Guest</option><option>2 Guests</option>
+          <option>3 Guests</option><option>4 Guests</option>
+          <option>5 Guests</option><option>6 Guests</option>
+          <option>7–10 Guests</option><option>10+ Guests (Event)</option>
+        </select>
+      </div>
+      <div class="form-group">
+        <label class="form-label" for="res-notes">Special Requests (Optional)</label>
+        <input type="text" id="res-notes" class="form-input" placeholder="Allergies, occasion, preferences...">
+      </div>
+      <button type="submit" class="btn-reserve">Confirm Reservation</button>
+    </form>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <span class="footer-logo">Candles</span>
+        <div class="footer-brand-sub">Restaurant &amp; Lounge</div>
+        <p class="footer-brand-desc">Awka's premier luxury dining and lounge destination. Where every moment is lit with warmth, elegance, and the finest flavours.</p>
+        <div class="footer-socials">
+          <a href="#" class="social-btn"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="social-btn"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="social-btn"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="social-btn"><i class="fab fa-tiktok"></i></a>
+                        <a href="#" class="social-btn"><i class="fab fa-youtube"></i></a>
+        </div>
+      </div>
+      <div>
+        <div class="footer-col-title">Navigate</div>
+        <ul class="footer-links">
+          <li><a href="#about">Our Story</a></li>
+          <li><a href="#features">Experience</a></li>
+          <li><a href="#menu">Order Online</a></li>
+          <li><a href="#dining">Dining Options</a></li>
+          <li><a href="#atmosphere">The Vibe</a></li>
+          <li><a href="#reservation">Reservations</a></li>
+        </ul>
+      </div>
+      <div>
+        <div class="footer-col-title">Services</div>
+        <ul class="footer-links">
+          <li><a href="#">Dine-in</a></li>
+          <li><a href="#">Takeaway</a></li>
+          <li><a href="#">Delivery</a></li>
+          <li><a href="#">Catering</a></li>
+          <li><a href="#">Private Events</a></li>
+          <li><a href="#">Corporate Dining</a></li>
+        </ul>
+      </div>
+      <div>
+        <div class="footer-col-title">Contact</div>
+        <p class="footer-address">
+          Rt. Hon. Uche Okafor Street<br>
+          Awka 420112<br>
+          Anambra State, Nigeria<br><br>
+          <a href="tel:+2340000000000" style="color:var(--gold);text-decoration:none;">+234 000 000 0000</a><br>
+          <a href="mailto:hello@candlesawka.com" style="color:var(--text-muted);text-decoration:none;font-size:0.78rem;">hello@candlesawka.com</a>
+        </p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="footer-copy">© <script>document.write(new Date().getFullYear())</script> <span>Candles Restaurant &amp; Lounge</span>. All rights reserved.</div>
+      <div class="footer-tagline">Designed for luxury dining experiences</div>
+    </div>
+  </div>
+</footer>
+
+<!-- CART FLOAT BUTTON -->
+<button class="cart-float" id="cartFloat" onclick="openCart()">
+   View Order
+  <span class="cart-badge" id="cartBadge">0</span>
+</button>
+
+<!-- CART DRAWER -->
+<div class="cart-overlay" id="cartOverlay" onclick="closeCart()"></div>
+<div class="cart-drawer" id="cartDrawer">
+  <div class="cart-header">
+    <div class="cart-header-title">Your Order</div>
+    <button class="cart-close" onclick="closeCart()">✕</button>
+  </div>
+  <div class="cart-body" id="cartBody">
+    <div class="cart-empty">
+      <div class="cart-empty-icon">🛒</div>
+      <p>Your order is empty.<br>Browse our menu above.</p>
+    </div>
+  </div>
+  <div class="cart-footer">
+    <div class="cart-total">
+      <span class="cart-total-label">Total</span>
+      <span class="cart-total-amount" id="cartTotal">₦0</span>
+    </div>
+    <button class="btn-order" onclick="placeOrder()">Place Order</button>
+    <div class="order-info">Delivery · Takeaway · Dine-in available</div>
+  </div>
+</div>
+
+<!-- ORDER TYPE MODAL -->
+<div class="order-modal" id="orderModal">
+  <div class="order-modal-box">
+    <div class="order-modal-title">How would you like your order?</div>
+    <div class="order-modal-sub">Select your preferred service method.</div>
+    <div class="order-type-btns">
+      <button class="order-type-btn active" onclick="selectOrderType(this,'Dine-in')">🍽️ Dine-in</button>
+      <button class="order-type-btn" onclick="selectOrderType(this,'Takeaway')">📦 Takeaway</button>
+      <button class="order-type-btn" onclick="selectOrderType(this,'Delivery')">🚗 Delivery</button>
+    </div>
+    <div class="order-modal-actions">
+      <button class="btn-cancel" onclick="closeOrderModal()">Cancel</button>
+      <button class="btn-reserve" style="flex:2" onclick="confirmOrder()">Confirm Order</button>
+    </div>
+  </div>
+</div>
+
+<!-- TOAST -->
+<div class="toast" id="toast"></div>
+<script src="script.js"></script>
+
+</body>
+</html>
