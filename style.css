@@ -824,6 +824,7 @@ section { position: relative; }
   border: 1px solid var(--border);
   padding: 0.6rem 1.5rem;
   font-size: 0.72rem; letter-spacing: 0.15em;
+  font-weight: bolder;
   text-transform: uppercase; color: var(--text-muted);
   transition: all var(--transition); cursor: default;
 }
@@ -1053,7 +1054,7 @@ footer {
   grid-template-columns: 2fr 1fr 1fr 1fr;
   gap: 3rem; margin-bottom: 3rem;
 }
-.footer-brand { }
+/* .footer-brand { } */
 .footer-logo {
   font-family: var(--serif); font-size: 2rem;
   color: var(--gold); letter-spacing: 0.15em;
@@ -1198,6 +1199,10 @@ footer {
   .features-grid { grid-template-columns: 1fr; }
   .menu-tabs { gap: 0.4rem; }
   .menu-tab { padding: 0.5rem 1rem; font-size: 0.65rem; }
+
+  .hero-badge {
+    margin-bottom: 2rem;
+  }
 }
 
 /* Gold shimmer effect */
