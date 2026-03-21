@@ -1199,6 +1199,14 @@ footer {
   .features-grid { grid-template-columns: 1fr; }
   .menu-tabs { gap: 0.4rem; }
   .menu-tab { padding: 0.5rem 1rem; font-size: 0.65rem; }
+  .hero-desc{
+    font-weight: 4rem;
+    font-size: 1rem;
+    color: #c9a84c;
+  }
+ .nav-logo span {
+color: #ede6d6;
+}
 
   .hero-badge {
     margin-bottom: 2rem;
